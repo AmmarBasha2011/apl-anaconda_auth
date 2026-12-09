@@ -1,20 +1,20 @@
 {
-  "name": "anaconda_auth",
-  "package": "anaconda-auth",
-  "version": "1.0.0",
-  "title": "مكتبة anaconda_auth — مكتبة anaconda_auth للغة APL للغة APL",
-  "description": "مكتبة anaconda_auth للغة APL. كلمات عربية للغة APL تلف حزمة anaconda_auth.",
-  "entry": "anaconda_auth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "anaconda-auth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "anaconda_auth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-anaconda_auth"
+ "name": "anaconda_auth",
+ "package": "anaconda-auth",
+ "version": "1.0.0",
+ "title": "مكتبة anaconda_auth للغة APL",
+ "description": "مكتبة anaconda_auth للغة APL. كلمات عربية للغة APL تلف حزمة anaconda_auth.",
+ "entry": "anaconda_auth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "anaconda-auth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "anaconda_auth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-anaconda_auth"
 }
